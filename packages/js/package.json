@@ -1,0 +1,16 @@
+{
+  "name": "persian-fact",
+  "version": "1.0.0",
+  "description": "Offline Persian random facts provider for Web, Node.js, Android, and Windows",
+  "type": "module",
+  "main": "./facts-provider.js",
+  "types": "./index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./facts-provider.js",
+      "types": "./index.d.ts"
+    }
+  },
+  "keywords": ["facts", "persian", "offline", "random-facts"],
+  "license": "MIT"
+}

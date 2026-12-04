@@ -1,6 +1,6 @@
 
 <div align="center">
- <h1 align="center">  Persian Fact 🇮🇷💡</h1>
+ <h1 align="center">  Persian Fact 💡</h1>
 </div>
 
 A lightweight, offline, and cross-platform package for displaying random Persian fun facts across **Web**, **Android**, and **Windows** applications.

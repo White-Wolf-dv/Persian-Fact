@@ -32,6 +32,10 @@ Persian-Fact/
     └── PersianFact.cs      # C# class for Windows
 ```
 
+<div align="center">
+  <img src="https://github.com/White-Wolf-dv/White-Wolf-dv/blob/main/Gif/63.gif" width="500" />
+</div>
+
 ---
 
 ## 🚀 Usage

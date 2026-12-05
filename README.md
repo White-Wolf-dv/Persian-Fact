@@ -36,7 +36,6 @@ Persian-Fact/
   <img src="https://github.com/White-Wolf-dv/White-Wolf-dv/blob/main/Gif/63.gif" width="500" />
 </div>
 
----
 
 ## 🚀 Usage
 
@@ -91,6 +90,10 @@ Console.WriteLine(randomFact.Fact);
 ```
 
 ---
+
+<div align="center">
+  <img src="https://github.com/White-Wolf-dv/White-Wolf-dv/blob/main/Gif/130.gif" width="500" />
+</div>
 
 ## 🤝 Contributing
 
